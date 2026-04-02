@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rashen Dias | Smart Security Solutions</title>
+    <meta name="description"
+        content="Dedicated sales professional specializing in smart lock and access control solutions for homes, offices, and hotels.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f2fcf5',
+                            100: '#e1f8e8',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            900: '#14532d',
+                        }
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.05)',
+                        'apple': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 24px 38px 3px rgba(0, 0, 0, 0.04), 0 9px 46px 8px rgba(0, 0, 0, 0.02)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Apple-esque Glassmorphism classes */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .glass-button {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+        }
+
+        /* Subtle float animation for hero */
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-12px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .hero-image {
+            animation: float 7s ease-in-out infinite;
+        }
+
+        /* Gradient background animation */
+        .bg-gradient-animate {
+            background: linear-gradient(-45deg, #ffffff, #f0fdf4, #eaf9ef, #ffffff);
+            background-size: 400% 400%;
+            animation: gradient-bg 15s ease infinite;
+        }
+
+        @keyframes gradient-bg {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Pulse for floating button */
+        .pulse-whatsapp {
+            animation: pulse-ring 2.5s infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+            }
+
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 15px rgba(34, 197, 94, 0);
+            }
+
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="bg-gradient-animate text-gray-800 antialiased min-h-screen relative selection:bg-brand-500 selection:text-white overflow-x-hidden">
+
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/94701308634" target="_blank" rel="noopener noreferrer"
+        class="fixed bottom-6 right-6 z-50 pulse-whatsapp bg-brand-500 text-white p-4 rounded-full shadow-2xl hover:bg-brand-600 transition-transform hover:scale-110 active:scale-95 flex items-center justify-center"
+        aria-label="Contact on WhatsApp">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 w-full z-40 bg-white/40 backdrop-blur-xl border-b border-white/40 shadow-sm h-[65px] sm:h-[80px] items-center px-6 justify-center flex transition-all duration-300">
+        <a href="https://www.smartlock.lk/" target="_blank" rel="noopener noreferrer"
+            class="flex items-center justify-center hover:opacity-80 transition-opacity z-50">
+            <img src="logo.png" alt="SmartLock.lk Logo"
+                class="h-24 sm:h-32 w-auto object-contain drop-shadow-md hover:scale-105 transition-transform duration-300">
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-36 pb-20 px-6 sm:px-12 max-w-5xl mx-auto flex flex-col items-center text-center">
+        <!-- Profile Picture Placeholder -->
+        <div class="relative w-40 h-40 sm:w-48 sm:h-48 mb-10" data-aos="zoom-in" data-aos-duration="1000">
+            <!-- Glow Effect -->
+            <div
+                class="absolute inset-0 bg-brand-400 rounded-full blur-2xl opacity-40 mix-blend-multiply flex-shrink-0">
+            </div>
+            <!-- Professional business man placeholder -->
+            <img src="sales.jpeg" alt="Rashen Dias"
+                class="hero-image relative w-full h-full object-cover rounded-full border-[6px] border-white shadow-apple ring-1 ring-black/5 ring-offset-4 pointer-events-none">
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-gray-900 mb-4" data-aos="fade-up"
+            data-aos-delay="100">
+            Rashen Dias
+        </h1>
+        <h2 class="text-xl sm:text-2xl font-medium text-brand-600 mb-6 bg-brand-100 flex items-center gap-2 px-5 py-2 rounded-full"
+            data-aos="fade-up" data-aos-delay="200">
+            <i data-lucide="briefcase" class="w-5 h-5"></i>
+            Sales Representative
+        </h2>
+        <p class="text-lg sm:text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed mb-12" data-aos="fade-up"
+            data-aos-delay="300">
+            “Providing Smart Security Solutions for Homes, Offices & Hotels”
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto" data-aos="fade-up" data-aos-delay="400">
+            <a href="https://wa.me/94701308634" target="_blank" rel="noopener noreferrer"
+                class="flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-4 bg-gray-900 text-white rounded-full font-medium shadow-apple hover:shadow-2xl hover:bg-black transition-all hover:-translate-y-1 active:scale-95">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+                Contact on WhatsApp
+            </a>
+            <a href="tel:+94701308634"
+                class="flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-4 glass-button text-gray-900 rounded-full font-medium shadow-sm hover:shadow-md hover:bg-white transition-all hover:-translate-y-1 active:scale-95">
+                <i data-lucide="phone" class="w-5 h-5 text-gray-600"></i>
+                Call Now
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-16 px-6 sm:px-12 relative" id="about">
+        <!-- Floating decorative blurs -->
+        <div class="absolute top-10 left-10 w-48 h-48 bg-brand-300 rounded-full blur-[80px] opacity-20 -z-10"></div>
+        <div class="absolute bottom-10 right-10 w-64 h-64 bg-blue-200 rounded-full blur-[80px] opacity-20 -z-10"></div>
+
+        <div class="max-w-4xl mx-auto glass-card shadow-apple border border-white/60 rounded-[2rem] p-8 sm:p-14 text-center"
+            data-aos="fade-up" data-aos-duration="800">
+            <div
+                class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-100 to-white shadow-sm text-brand-600 mb-6">
+                <i data-lucide="user" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 mb-6">About Me</h3>
+            <p class="text-gray-600 text-lg sm:text-xl leading-relaxed max-w-3xl mx-auto font-light">
+                Dedicated sales professional specializing in <strong class="text-gray-900 font-semibold">smart lock and
+                    access control solutions</strong>. Helping clients secure their properties with modern, reliable,
+                and user-friendly security systems.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 px-6 sm:px-12 max-w-6xl mx-auto" id="services">
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-center text-gray-900 mb-14" data-aos="fade-up">
+            Premium Services</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white/50 backdrop-blur-xl border border-white shadow-sm hover:shadow-apple p-8 sm:p-10 rounded-[2rem] transition-all duration-300 hover:-translate-y-2 group"
+                data-aos="fade-up" data-aos-delay="0">
+                <div
+                    class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100 mb-6 text-gray-900 group-hover:scale-110 group-hover:text-brand-500 transition-all duration-300">
+                    <i data-lucide="lock" class="w-8 h-8 stroke-1"></i>
+                </div>
+                <h4 class="text-2xl font-bold tracking-tight text-gray-900 mb-3">Smart Door Locks</h4>
+                <p class="text-gray-500 text-lg font-light leading-relaxed">Premium keyless entry systems designed for
+                    modern homes and luxury apartments.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white/50 backdrop-blur-xl border border-white shadow-sm hover:shadow-apple p-8 sm:p-10 rounded-[2rem] transition-all duration-300 hover:-translate-y-2 group"
+                data-aos="fade-up" data-aos-delay="100">
+                <div
+                    class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100 mb-6 text-gray-900 group-hover:scale-110 group-hover:text-brand-500 transition-all duration-300">
+                    <i data-lucide="scan-face" class="w-8 h-8 stroke-1"></i>
+                </div>
+                <h4 class="text-2xl font-bold tracking-tight text-gray-900 mb-3">Access Control Systems</h4>
+                <p class="text-gray-500 text-lg font-light leading-relaxed">Highly secure and scalable entry management
+                    solutions for commercial spaces and offices.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white/50 backdrop-blur-xl border border-white shadow-sm hover:shadow-apple p-8 sm:p-10 rounded-[2rem] transition-all duration-300 hover:-translate-y-2 group"
+                data-aos="fade-up" data-aos-delay="200">
+                <div
+                    class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100 mb-6 text-gray-900 group-hover:scale-110 group-hover:text-brand-500 transition-all duration-300">
+                    <i data-lucide="hotel" class="w-8 h-8 stroke-1"></i>
+                </div>
+                <h4 class="text-2xl font-bold tracking-tight text-gray-900 mb-3">Hotel Lock Systems</h4>
+                <p class="text-gray-500 text-lg font-light leading-relaxed">Centralized intelligent card and digital
+                    lock systems tailored for the hospitality industry.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="bg-white/50 backdrop-blur-xl border border-white shadow-sm hover:shadow-apple p-8 sm:p-10 rounded-[2rem] transition-all duration-300 hover:-translate-y-2 group"
+                data-aos="fade-up" data-aos-delay="300">
+                <div
+                    class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100 mb-6 text-gray-900 group-hover:scale-110 group-hover:text-brand-500 transition-all duration-300">
+                    <i data-lucide="wrench" class="w-8 h-8 stroke-1"></i>
+                </div>
+                <h4 class="text-2xl font-bold tracking-tight text-gray-900 mb-3">Installation & Maintenance</h4>
+                <p class="text-gray-500 text-lg font-light leading-relaxed">Professional setup and reliable after-sales
+                    support to ensure safety and system longevity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Solutions Gallery Section -->
+    <section class="py-24 px-6 sm:px-12 max-w-7xl mx-auto overflow-hidden" id="featured-products">
+        <div class="text-center mb-16" data-aos="fade-down">
+            <span class="text-brand-500 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Our Portfolio</span>
+            <h3 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-gray-900">Featured Solutions</h3>
+            <p class="text-gray-500 mt-4 text-lg max-w-2xl mx-auto font-light">Explore our state-of-the-art security
+                installations and premium hardware specifically engineered for absolute safety.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
+            <!-- Product 1 -->
+            <div class="group relative rounded-[2.5rem] overflow-hidden shadow-apple hover:shadow-[0_30px_60px_-15px_rgba(34,197,94,0.3)] transition-all duration-700 cursor-pointer border border-white/60 bg-white"
+                data-aos="fade-up" data-aos-delay="0">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 z-10 w-full h-full">
+                </div>
+                <!-- Add Image 1 Here -->
+                <img src="product-1.png" alt="Smart Security Solutions"
+                    class="w-full h-full object-cover aspect-[4/5] transform group-hover:scale-110 transition-transform duration-[1000ms] ease-out">
+                <div
+                    class="absolute bottom-0 left-0 w-full p-8 sm:p-10 translate-y-12 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out z-20 flex flex-col justify-end">
+                    <div
+                        class="w-12 h-1 bg-brand-500 mb-4 rounded-full transform scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700 delay-300">
+                    </div>
+                    <h4 class="text-2xl sm:text-3xl font-bold text-white mb-3 tracking-tight">Smart Security</h4>
+                    <p class="text-gray-300 text-sm sm:text-base font-light leading-relaxed">Premium branded locks
+                        including Kaadas and Philips for homes and offices.</p>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="group relative rounded-[2.5rem] overflow-hidden shadow-apple hover:shadow-[0_30px_60px_-15px_rgba(59,130,246,0.3)] transition-all duration-700 cursor-pointer border border-white/60 bg-white md:mt-12"
+                data-aos="fade-up" data-aos-delay="150">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-blue-900/90 via-blue-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 z-10 w-full h-full">
+                </div>
+                <!-- Add Image 2 Here -->
+                <img src="product-2.png" alt="Access Control Systems"
+                    class="w-full h-full object-cover aspect-[4/5] transform group-hover:scale-110 transition-transform duration-[1000ms] ease-out">
+                <div
+                    class="absolute bottom-0 left-0 w-full p-8 sm:p-10 translate-y-12 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out z-20 flex flex-col justify-end">
+                    <div
+                        class="w-12 h-1 bg-blue-500 mb-4 rounded-full transform scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700 delay-300">
+                    </div>
+                    <h4 class="text-2xl sm:text-3xl font-bold text-white mb-3 tracking-tight">Access Control</h4>
+                    <p class="text-blue-100 text-sm sm:text-base font-light leading-relaxed">Multi-layer authentication:
+                        Fingerprint, Face ID, RFID & Mobile Management.</p>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="group relative rounded-[2.5rem] overflow-hidden shadow-apple hover:shadow-[0_30px_60px_-15px_rgba(234,179,8,0.3)] transition-all duration-700 cursor-pointer border border-white/60 bg-white"
+                data-aos="fade-up" data-aos-delay="300">
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-yellow-900/90 via-yellow-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 z-10 w-full h-full">
+                </div>
+                <!-- Add Image 3 Here -->
+                <img src="product-3.png" alt="Hotel Lock Systems"
+                    class="w-full h-full object-cover aspect-[4/5] transform group-hover:scale-110 transition-transform duration-[1000ms] ease-out">
+                <div
+                    class="absolute bottom-0 left-0 w-full p-8 sm:p-10 translate-y-12 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out z-20 flex flex-col justify-end">
+                    <div
+                        class="w-12 h-1 bg-yellow-500 mb-4 rounded-full transform scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-700 delay-300">
+                    </div>
+                    <h4 class="text-2xl sm:text-3xl font-bold text-white mb-3 tracking-tight">ORBITA Hotel Systems</h4>
+                    <p class="text-yellow-100 text-sm sm:text-base font-light leading-relaxed">Luxury smart lock
+                        solutions customized for modern hotels. Authorized sellers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section class="py-16 px-6 sm:px-12 max-w-5xl mx-auto" id="benefits">
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-center text-gray-900 mb-12" data-aos="fade-up">Why
+            Choose Me</h3>
+        <div class="glass-card shadow-apple rounded-[2.5rem] p-8 sm:p-12 overflow-hidden relative" data-aos="fade-up"
+            data-aos-delay="100">
+            <!-- Background gradient line -->
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-300 via-brand-500 to-blue-400">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-8 gap-x-12">
+                <div class="flex items-center gap-5 p-2 rounded-2xl hover:bg-white/50 transition-colors">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center text-gray-900">
+                        <i data-lucide="headphones" class="w-6 h-6 stroke-1"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-semibold text-gray-900">Professional Consultation</span>
+                        <span class="text-sm text-gray-500 mt-1 block">Expert advice tailored to your needs</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-5 p-2 rounded-2xl hover:bg-white/50 transition-colors">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center text-gray-900">
+                        <i data-lucide="rocket" class="w-6 h-6 stroke-1"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-semibold text-gray-900">Fast Installation</span>
+                        <span class="text-sm text-gray-500 mt-1 block">Quick and hassle-free setup</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-5 p-2 rounded-2xl hover:bg-white/50 transition-colors">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center text-gray-900">
+                        <i data-lucide="shield-check" class="w-6 h-6 stroke-1"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-semibold text-gray-900">Reliable Support</span>
+                        <span class="text-sm text-gray-500 mt-1 block">Dedicated after-sales assistance</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-5 p-2 rounded-2xl hover:bg-white/50 transition-colors">
+                    <div
+                        class="flex-shrink-0 w-12 h-12 rounded-2xl bg-white shadow-sm border border-gray-100 flex items-center justify-center text-gray-900">
+                        <i data-lucide="tool" class="w-6 h-6 stroke-1"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-semibold text-gray-900">Free Maintenance</span>
+                        <span class="text-sm text-gray-500 mt-1 block">T&C apply to maintenance services</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Visit CTA Section -->
+    <section class="py-12 px-6 sm:px-12 max-w-5xl mx-auto" id="website-cta" data-aos="fade-up" data-aos-duration="800">
+        <div class="bg-gradient-to-br from-gray-900 to-black rounded-[2.5rem] p-8 sm:p-12 relative overflow-hidden shadow-apple flex flex-col md:flex-row items-center justify-between gap-8 border border-white/10">
+            <!-- Decorative Glows -->
+            <div class="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-1/3 w-72 h-72 bg-brand-500 rounded-full blur-[100px] opacity-20 pointer-events-none"></div>
+            <div class="absolute top-1/2 right-0 -translate-y-1/2 translate-x-1/3 w-72 h-72 bg-blue-600 rounded-full blur-[100px] opacity-20 pointer-events-none"></div>
+
+            <div class="relative z-10 text-center md:text-left flex-1">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-brand-400 text-sm font-medium mb-6 backdrop-blur-md shadow-sm">
+                    <i data-lucide="globe" class="w-4 h-4"></i>
+                    Official Website
+                </div>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white mb-4 tracking-tight">Need More Information?</h3>
+                <p class="text-gray-400 text-lg font-light max-w-md mx-auto md:mx-0 leading-relaxed">Explore our complete catalog of smart locks, technical specifications, and company details.</p>
+            </div>
+            
+            <div class="relative z-10 shrink-0 mt-4 md:mt-0">
+                <a href="https://www.smartlock.lk/" target="_blank" rel="noopener noreferrer" class="group relative inline-flex items-center justify-center gap-3 bg-white text-gray-900 px-8 py-5 rounded-full font-bold text-lg overflow-hidden transition-all hover:scale-105 active:scale-95 shadow-[0_0_30px_rgba(255,255,255,0.1)] hover:shadow-[0_0_40px_rgba(255,255,255,0.4)]">
+                    <span class="relative z-10">Visit SmartLock.lk</span>
+                    <i data-lucide="external-link" class="w-6 h-6 relative z-10 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
+                    <!-- Hover swoop effect -->
+                    <div class="absolute inset-0 bg-gray-100 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out z-0"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-24 px-6 sm:px-12 max-w-4xl mx-auto" id="contact">
+        <div class="bg-[#111111] rounded-[3rem] p-10 sm:p-16 text-center shadow-[0_20px_50px_-12px_rgba(0,0,0,0.5)] relative overflow-hidden"
+            data-aos="zoom-in" data-aos-duration="1000">
+            <!-- Decorative background elements -->
+            <div
+                class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/3 w-80 h-80 bg-brand-600 rounded-full blur-[100px] opacity-30">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/3 w-80 h-80 bg-blue-600 rounded-full blur-[100px] opacity-20">
+            </div>
+
+            <div class="relative z-10">
+                <div
+                    class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white/10 text-white mb-8 border border-white/10 backdrop-blur-md">
+                    <i data-lucide="shield" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-5">Let's Secure Your Space</h3>
+                <p class="text-gray-400 mb-12 text-lg sm:text-xl max-w-xl mx-auto font-light">Get in touch today for a
+                    free consultation and find the perfect security system for your unique needs.</p>
+
+                <div class="flex flex-col sm:flex-row gap-5 max-w-2xl mx-auto justify-center">
+                    <a href="https://wa.me/94701308634" target="_blank" rel="noopener noreferrer"
+                        class="flex items-center justify-center gap-3 w-full sm:w-auto px-10 py-5 bg-brand-500 text-white rounded-full font-semibold text-lg hover:bg-brand-400 transition-all hover:scale-105 active:scale-95 shadow-[0_0_30px_rgba(34,197,94,0.3)] hover:shadow-[0_0_40px_rgba(34,197,94,0.5)] group">
+                        <i data-lucide="message-circle" class="w-6 h-6 group-hover:animate-bounce"></i>
+                        Chat on WhatsApp
+                    </a>
+                    <a href="tel:+94701308634"
+                        class="flex items-center justify-center gap-3 w-full sm:w-auto px-10 py-5 bg-white/5 backdrop-blur-md text-white rounded-full font-medium border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all hover:scale-105 active:scale-95">
+                        <i data-lucide="phone-call" class="w-5 h-5 text-gray-300"></i>
+                        <span class="tracking-widest">070 1308634</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pb-10 pt-6 text-center text-gray-400 text-sm font-light">
+        <p>&copy; 2026 Rashen Dias - <a href="https://www.smartlock.lk/" target="_blank" rel="noopener noreferrer"
+                class="hover:text-brand-500 transition-colors font-medium">SmartLock.lk</a>. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Initialize AOS Animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+
+</html>
